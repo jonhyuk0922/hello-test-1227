@@ -3,9 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>공사 중</title>
+<title>조녁 자기소개</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F2EBDC; --cobalt:#0B3FBF; --orange:#FF5A1F; --navy:#0A1633; --white:#FFFFFF;
+  --head:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{word-break:keep-all;background:var(--cream);color:var(--navy);font-family:var(--body);font-weight:500;overflow-x:hidden}
+.page{display:grid;grid-template-columns:440px 1fr;height:1000px;min-height:100vh}
+
+/* left poster panel */
+.poster{position:relative;background:var(--cobalt);color:var(--cream);overflow:hidden;padding:56px 40px 40px}
+.poster .circle{position:absolute;width:520px;height:520px;border-radius:50%;background:var(--orange);left:-120px;bottom:60px}
+.poster .tri{position:absolute;right:-60px;bottom:120px;width:0;height:0;border-left:230px solid transparent;border-right:230px solid transparent;border-bottom:400px solid var(--cream);transform:rotate(-14deg);mix-blend-mode:normal;opacity:.96}
+.poster .bar{position:absolute;left:-40px;bottom:250px;width:560px;height:46px;background:var(--navy);transform:rotate(-16deg)}
+.poster .sq{position:absolute;right:36px;bottom:56px;width:120px;height:120px;border:14px solid var(--orange);transform:rotate(12deg)}
+h1{position:relative;z-index:2;font-family:var(--head);font-weight:400;font-size:190px;line-height:1;letter-spacing:-4px;color:var(--cream);transform:rotate(-3deg);transform-origin:left top;margin-top:10px}
+.tag{position:relative;z-index:2;margin-top:34px;font-family:var(--head);font-size:30px;line-height:1.35;background:var(--orange);color:var(--navy);display:inline-block;padding:10px 16px;transform:rotate(1.5deg)}
+.link{position:absolute;z-index:3;left:40px;bottom:40px;font-family:var(--head);font-size:24px;color:var(--cream);background:var(--navy);padding:12px 20px;text-decoration:none;border-bottom:6px solid var(--orange)}
+.link:hover,.link:focus-visible{background:var(--cream);color:var(--navy);outline:none}
+
+/* right */
+.right{display:grid;grid-template-rows:64px 1fr;min-width:0}
+.strip{display:flex;align-items:center;gap:16px;background:var(--navy);color:var(--cream);padding:0 32px;font-family:var(--head);font-size:26px}
+.strip i{display:block;width:22px;height:22px;background:var(--orange);border-radius:50%}
+.strip i+i{background:var(--cobalt);border-radius:0}
+.strip i+i+i{width:0;height:0;background:none;border-left:12px solid transparent;border-right:12px solid transparent;border-bottom:22px solid var(--cream);border-radius:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);min-height:0}
+.k{position:relative;overflow:hidden;padding:22px 32px 20px;display:flex;flex-direction:column;min-width:0}
+.k>*{position:relative;z-index:2}
+.k h2{font-family:var(--head);font-weight:400;font-size:26px;line-height:1.25;margin-bottom:6px}
+.k p{font-size:17px;line-height:1.5;font-weight:700;margin-bottom:10px}
+.k .deco{position:absolute;z-index:1}
+
+.k1{background:var(--cream)}
+.k1 .deco{width:190px;height:190px;border-radius:50%;background:var(--orange);right:-30px;top:150px}
+.k2{background:var(--cobalt);color:var(--cream)}
+.k2 .deco{width:200px;height:200px;background:var(--navy);right:-50px;bottom:-70px;transform:rotate(25deg)}
+.k3{background:var(--orange);color:var(--navy)}
+.k3 .deco{width:0;height:0;border-left:74px solid transparent;border-right:74px solid transparent;border-bottom:126px solid var(--cobalt);left:-34px;bottom:-26px;transform:rotate(-14deg)}
+.k4{background:var(--navy);color:var(--cream)}
+.k4 .deco{width:150px;height:150px;border-radius:50%;border:22px solid var(--orange);left:-60px;bottom:-60px}
+
+.box{font-size:18px;line-height:1.35;font-weight:900;padding:9px 12px;text-align:center;display:flex;align-items:center;justify-content:center}
+.d{margin:auto 0;display:flex}
+/* 1 stair */
+.stair{flex-direction:column;gap:24px;width:100%}
+.stair .box{background:var(--cobalt);color:var(--cream);width:290px;position:relative;height:54px}
+.stair .box:nth-child(2){margin-left:70px}.stair .box:nth-child(3){margin-left:140px}.stair .box:nth-child(4){margin-left:210px}
+.stair .box:not(:last-child)::before{content:"";position:absolute;left:101px;bottom:-12px;width:6px;height:12px;background:var(--orange)}
+.stair .box:not(:last-child)::after{content:"";position:absolute;left:90px;bottom:-24px;border-left:14px solid transparent;border-right:14px solid transparent;border-top:14px solid var(--orange)}
+/* 2 row */
+.row{align-items:stretch;width:100%}
+.row .box{flex:1 1 0;background:var(--orange);color:var(--navy);height:150px;min-width:0;padding:8px 6px;font-size:18px}
+.row .ar{flex:0 0 26px;position:relative;align-self:center;height:5px;background:var(--cream)}
+.row .ar::after{content:"";position:absolute;right:-2px;top:-8px;border-top:10.5px solid transparent;border-bottom:10.5px solid transparent;border-left:14px solid var(--cream)}
+/* 3 snake: 윗줄은 왼쪽에서 오른쪽, 아랫줄은 오른쪽에서 왼쪽 */
+.snake{flex-direction:column;align-items:flex-start;width:100%}
+.snake .srow{display:flex;align-items:center;width:496px}
+.snake .srow.rev{flex-direction:row-reverse}
+.snake .box{background:var(--cream);color:var(--navy);border:4px solid var(--navy);height:70px;flex:0 0 auto}
+.snake .b1{width:100px;border-radius:50%;height:100px;padding:0}
+.snake .b2{width:150px}.snake .b3{width:190px}
+.snake .b4{width:190px}.snake .b5{width:170px;background:var(--navy);color:var(--cream)}
+.snake .ar{flex:0 0 28px;position:relative;align-self:center;height:6px;background:var(--navy)}
+.snake .ar::after{content:"";position:absolute;right:-2px;top:-9px;border-top:12px solid transparent;border-bottom:12px solid transparent;border-left:15px solid var(--navy)}
+.snake .rev .ar::after{right:auto;left:-2px;border-left:0;border-right:15px solid var(--navy)}
+.snake .down{width:496px;height:34px;position:relative}
+.snake .down::before{content:"";position:absolute;right:92px;top:0;width:6px;height:20px;background:var(--navy)}
+.snake .down::after{content:"";position:absolute;right:83px;top:18px;border-left:12px solid transparent;border-right:12px solid transparent;border-top:15px solid var(--navy)}
+/* 4 tower */
+.tower{flex-direction:column-reverse;align-items:center;gap:17px;width:100%}
+.tower .box{background:var(--cobalt);color:var(--cream);height:40px;padding:0 10px;position:relative}
+.tower .t1{width:150px}.tower .t2{width:230px}.tower .t3{width:310px}.tower .t4{width:390px}.tower .t5{width:470px;background:var(--orange);color:var(--navy)}
+.tower .box:not(:last-child)::after{content:"";position:absolute;left:50%;top:-15px;margin-left:-12px;border-left:12px solid transparent;border-right:12px solid transparent;border-bottom:14px solid var(--orange)}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+@media (max-width:900px){
+  .page{grid-template-columns:1fr;height:auto}
+  .poster{min-height:560px}
+  h1{font-size:170px;text-shadow:7px 7px 0 var(--navy)}
+  .poster .tri{bottom:20px}
+  .grid{grid-template-columns:1fr;grid-template-rows:none}
+  .k{padding:32px 24px}
+  .right{grid-template-rows:auto auto}
+  .strip{height:64px}
+  .stair .box{width:200px}
+  .stair .box:nth-child(2){margin-left:40px}.stair .box:nth-child(3){margin-left:80px}.stair .box:nth-child(4){margin-left:120px}
+  .row{flex-direction:column;align-items:stretch}
+  .row .box{flex:0 0 auto;height:60px}
+  .row .ar{flex:0 0 28px;width:5px;height:28px;align-self:center}
+  .row .ar::after{right:auto;left:-8px;top:auto;bottom:-4px;border-left:10.5px solid transparent;border-right:10.5px solid transparent;border-top:14px solid var(--cream);border-bottom:0}
+  .snake .srow,.snake .down{width:330px}
+  .snake .b1{width:70px;height:70px}.snake .b2{width:94px}.snake .b3{width:130px}.snake .b4{width:130px}.snake .b5{width:110px}
+  .snake .ar{flex:0 0 18px}.snake .box{font-size:16px;padding:6px}
+  .snake .down::before{right:62px}.snake .down::after{right:53px}
+  .stair .box:not(:last-child)::before{left:71px}.stair .box:not(:last-child)::after{left:60px}
+  .tower .t1{width:120px}.tower .t2{width:170px}.tower .t3{width:220px}.tower .t4{width:270px}.tower .t5{width:320px}
+}
+@media (min-width:901px) and (max-height:900px){ .page{height:1000px} }
+</style>
 </head>
 <body>
-<p>공사 중</p>
+<main class="page">
+  <section class="poster">
+    <div class="circle"></div><div class="tri"></div><div class="bar"></div><div class="sq"></div>
+    <h1>조녁</h1>
+    <p class="tag">기업의 환경에 맞는<br>AX를 설계합니다.</p>
+    <a class="link" href="https://www.jonyukcompany.com/" target="_blank" rel="noopener">jonyukcompany.com</a>
+  </section>
+
+  <section class="right">
+    <div class="strip"><i></i><i></i><i></i><span>강점 키워드 4가지</span></div>
+    <div class="grid">
+
+      <article class="k k1">
+        <div class="deco"></div>
+        <h2>S 그룹사 임원교육 설계 및 운영 참여</h2>
+        <p>임원이 에이전트를 직접 만들어 보는 교육과 해커톤을 설계하고 진행했습니다.</p>
+        <div class="d stair">
+          <div class="box">콘셉트 · 커리큘럼 설계</div>
+          <div class="box">실습 중심 교육</div>
+          <div class="box">임원 해커톤</div>
+          <div class="box">결과물 발표</div>
+        </div>
+      </article>
+
+      <article class="k k2">
+        <div class="deco"></div>
+        <h2>S 전자 AX 프로젝트 다수 참여</h2>
+        <p>현업 업무를 에이전트로 바꾸는 과제에 진단부터 적용까지 참여했습니다.</p>
+        <div class="d row">
+          <div class="box"><span>업무 진단 <span style="white-space:nowrap">As-Is</span></span></div><div class="ar"></div>
+          <div class="box"><span>개선안 <span style="white-space:nowrap">To-Be</span></span></div><div class="ar"></div>
+          <div class="box">에이전트 도입 기획</div><div class="ar"></div>
+          <div class="box">교육 · 적용</div>
+        </div>
+      </article>
+
+      <article class="k k3">
+        <div class="deco"></div>
+        <h2>MBC PD수첩 AI 챗봇 개발 및 출연</h2>
+        <p>방송 실험에 쓸 AI 앱과 챗봇을 만들고 인터뷰에 출연했습니다.</p>
+        <div class="d snake">
+          <div class="srow"><div class="box b1">가설</div><div class="ar"></div><div class="box b2">실험 설계</div><div class="ar"></div><div class="box b3">앱 · 챗봇 개발</div></div>
+          <div class="down"></div>
+          <div class="srow rev"><div class="box b4">현장 실험</div><div class="ar"></div><div class="box b5">방송 출연</div></div>
+        </div>
+      </article>
+
+      <article class="k k4">
+        <div class="deco"></div>
+        <h2>길벗IT 「요즘 일잘러를 위한 클로드 업무 자동화」 단독저서</h2>
+        <p>직장인이 업무를 자동화하는 과정을 처음부터 끝까지 쓴 책입니다. 출간 예정.</p>
+        <div class="d tower">
+          <div class="box t1">개념</div>
+          <div class="box t2">개인 업무 자동화</div>
+          <div class="box t3">데이터 기반 의사결정</div>
+          <div class="box t4">멀티에이전트</div>
+          <div class="box t5">자동화 운영 체계</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
 </body>
 </html>
+
+<p>GitHub에 처음 올린 페이지입니다.</p>
